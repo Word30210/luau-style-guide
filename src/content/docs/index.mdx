@@ -1,0 +1,32 @@
+---
+title: Word의 Luau 스타일 가이드
+description: 독립형 Luau(Lute 등)를 1차 대상으로 하는 코딩 스타일 가이드
+template: splash
+hero:
+  tagline: 일관성은 정답보다 중요하다. 쓰기보다 읽기를 최적화하라.
+  actions:
+    - text: 개요 읽기
+      link: /overview/
+      icon: right-arrow
+      variant: primary
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid stagger>
+	<Card title="지도 원칙" icon="approve-check">
+		다섯 가지 메타 원칙으로 모든 세부 규칙의 우선순위를 정한다.
+		[1장 바로가기](/sections/guiding-principles/)
+	</Card>
+	<Card title="파일 구조" icon="document">
+		모듈 파일을 같은 순서로 배치해 임포트와 공개 인터페이스를 한눈에.
+		[2장 바로가기](/sections/file-structure/)
+	</Card>
+	<Card title="모듈과 require" icon="puzzle">
+		알파벳 정렬과 출처별 블록 분리로 의존 그래프를 정적으로 추출 가능하게.
+		[3장 바로가기](/sections/modules/)
+	</Card>
+	<Card title="이후 챕터" icon="pencil">
+		타입 시스템, 명명 규칙, 함수, 클래스 등 12개 챕터가 작성 중이다.
+	</Card>
+</CardGrid>
