@@ -2,7 +2,7 @@
 
 Luau 코드에 대한 범용 코딩 스타일 가이드를 Astro Starlight 사이트로 제공한다.
 
-원본 출력물은 [`src/content/docs/conventions/`](src/content/docs/conventions/)에 챕터별 Markdown으로 분할되어 있으며, 빌드 시 사이드바가 자동 생성된다.
+원본 출력물은 [`src/content/docs/`](src/content/docs/)에 챕터별 Markdown으로 분할되어 있으며, 빌드 시 사이드바가 자동 생성된다.
 
 ## 명령
 
@@ -22,7 +22,9 @@ Luau 코드에 대한 범용 코딩 스타일 가이드를 Astro Starlight 사�
 │   ├── content/
 │   │   └── docs/
 │   │       ├── index.mdx          ← 랜딩 (splash)
-│   │       └── conventions/       ← 컨벤션 챕터 (1~15)
+│   │       ├── overview/          ← 가이드 개요
+│   │       ├── introduction/      ← 가이드 소개
+│   │       └── sections/          ← 가이드 본문
 │   └── content.config.ts
 ├── public/
 ├── astro.config.mjs               ← 사이드바·로케일 설정
